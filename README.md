@@ -32,15 +32,15 @@ Test set: 4,000 rows, of which 200 are ransomware.
 
 | File | Description |
 |---|---|
-| `group_1.py` | Full training and evaluation script |
+| `script.py` | Full training and evaluation script |
 | `notebook.ipynb` | The same model, explained step by step, with outputs |
 | `requirements.txt` | Pinned library versions |
-| `student_dataset.csv` | The course dataset (see Data) |
+| `bitcoinheist_20k_sample.csv` | The course dataset (see Data) |
 | `figures/` | Pipeline diagrams and result plots |
 
 ## Data
 
-`student_dataset.csv` is the file provided by the course: a stratified 20,000-row sample of the BitcoinHeist dataset with 95% class 0 and 5% class 1. It has eight features (`year, day, length, weight, count, looped, neighbors, income`) and a binary `label`. The Bitcoin address column was removed.
+`bitcoinheist_20k_sample.csv` is the reduced dataset provided by the course: a stratified 20,000-row sample of the BitcoinHeist dataset with 95% class 0 and 5% class 1. It has eight features (`year, day, length, weight, count, looped, neighbors, income`) and a binary `label`. The Bitcoin address column was removed.
 
 The source data is the Bitcoin Heist Ransomware Address dataset by Akcora et al., from the UCI Machine Learning Repository (https://doi.org/10.24432/C5BG8V), and is licensed under CC BY 4.0.
 
@@ -48,7 +48,7 @@ The source data is the Bitcoin Heist Ransomware Address dataset by Akcora et al.
 
 ```bash
 pip install -r requirements.txt
-python group_1.py
+python script.py
 ```
 
 The script prints the results and saves `confusion_matrix.png` and `threshold_curve.png`. Versions are pinned because other versions of scikit-learn and XGBoost gave slightly different CV scores.
@@ -69,4 +69,4 @@ The script prints the results and saves `confusion_matrix.png` and `threshold_cu
 
 ## Authors
 
-Mohammed Yaser Rabeea and Mohamed Fadhel Abbas
+Mohammed Rabeea and Mohamed Fadhel

@@ -4,7 +4,7 @@ Bitcoin ransomware detection.
 
 Authors:
     Mohammed Rabeea
-    Mohamed Fadhel 
+    Mohamed Fadhel
 
 Final model: soft-voting blend of two XGBoost pipelines (one algorithm).
     Model A (campaign):  TargetEncoder on the exact amount + 26 base features -> XGBoost
@@ -15,9 +15,9 @@ threshold with the best class-1 F1 (inner 5-fold CV). GridSearchCV tunes Model A
 max_depth and learning_rate and the blend weights (outer 5-fold CV, class-1 F1).
 All tuning uses the 80% training set only. The 20% test set is used once at the end.
 
-Run (with student_dataset.csv in the same folder; see README.md):
+Run (with bitcoinheist_20k_sample.csv in the same folder; see README.md):
     pip install -r requirements.txt
-    python group_1.py
+    python script.py
 
 Outputs: printed results, plus confusion_matrix.png and threshold_curve.png.
 """
@@ -51,7 +51,7 @@ start_time = time.time()
 # =============================================================================
 # 1. Load the dataset
 # =============================================================================
-df = pd.read_csv(HERE / "student_dataset.csv")
+df = pd.read_csv(HERE / "bitcoinheist_20k_sample.csv")
 print("Shape:", df.shape)
 print(df["label"].value_counts().to_string(), "\n")
 
