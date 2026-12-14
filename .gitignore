@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+*.pkl
+/confusion_matrix.png
+/threshold_curve.png

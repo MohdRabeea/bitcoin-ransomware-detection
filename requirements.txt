@@ -1,0 +1,15 @@
+# Libraries needed to run group_1.py (Python 3.14)
+# Install with:  pip install -r requirements.txt
+#
+# xgboost is not part of a default scikit-learn installation, so it is listed here.
+# TunedThresholdClassifierCV needs scikit-learn 1.5 or newer.
+# Versions are pinned because other versions gave slightly different CV scores.
+
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+matplotlib==3.11.2
+joblib==1.6.0
+threadpoolctl==3.8.0
