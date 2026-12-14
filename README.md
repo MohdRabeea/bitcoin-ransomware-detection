@@ -69,4 +69,4 @@ The script prints the results and saves `confusion_matrix.png` and `threshold_cu
 
 ## Authors
 
-Mohammed Yaser Rabeea and Mohamed Fadhel Abbas
+Mohammed Rabeea and Mohamed Fadhel
